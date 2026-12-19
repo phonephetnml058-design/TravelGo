@@ -1,0 +1,656 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: white;
+}
+
+/* HEADER */
+.header {
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+    color: #2789d0;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo i {
+    font-size: 25px;
+    margin-right: 5px;
+}
+
+.logo span,
+.footer-logo span {
+    color: #f07827;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar a {
+    color: #30277f;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.navbar a.active {
+    color: white;
+    background: #3021b8;
+    padding: 9px 15px;
+    border-radius: 20px;
+}
+
+.navbar a:hover {
+    color: #f28b24;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-icons a {
+    color: #399bd4;
+    font-size: 21px;
+    text-decoration: none;
+}
+
+.booking-btn {
+    background: #f28b24;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BANNER */
+.banner {
+    height: 260px;
+    background:
+        linear-gradient(rgba(0,0,0,0.12),rgba(0,0,0,0.12)),
+        url("501.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: flex-start;
+    padding: 28px 35px;
+    color: white;
+}
+
+.banner-content h1 {
+    font-family: Georgia, serif;
+    font-size: 62px;
+    font-weight: normal;
+}
+
+.banner-content p {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 8px 15px;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 13px 10px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #46568e;
+}
+
+.breadcrumb a {
+    color: #46568e;
+    text-decoration: none;
+}
+
+.breadcrumb a:first-child i {
+    color: #389bd4;
+}
+
+.breadcrumb a:hover {
+    color: #f28b24;
+}
+
+/* MAIN LAYOUT */
+.main-container {
+    display: grid;
+    grid-template-columns: 58% 42%;
+    gap: 15px;
+    padding: 0 10px 20px;
+}
+
+.left-content,
+.right-content {
+    min-width: 0;
+}
+
+/* GALLERY */
+.gallery {
+    width: 100%;
+}
+
+.main-image {
+    width: 100%;
+    height: 310px;
+    overflow: hidden;
+    border-radius: 3px;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.main-image img:hover {
+    transform: scale(1.04);
+}
+
+.small-images {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.small-images img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.small-images img:hover {
+    opacity: 0.8;
+}
+
+/* TOUR INFORMATION */
+.tour-information {
+    padding: 0 12px;
+}
+
+.tour-information > h2 {
+    color: #343e79;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: #555;
+}
+
+.stars {
+    color: #f2bd35;
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.price strong {
+    font-size: 19px;
+    color: #d9a15e;
+}
+
+.old-price {
+    font-size: 12px;
+    color: #aaa;
+    text-decoration: line-through;
+}
+
+.discount {
+    background: #f28b24;
+    color: white;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* DETAILS */
+.tour-details {
+    margin-bottom: 18px;
+}
+
+.tour-details p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.tour-details i {
+    color: #399bd4;
+    width: 25px;
+    font-size: 16px;
+}
+
+.tour-details span {
+    font-weight: bold;
+}
+
+/* HIGHLIGHTS */
+.highlights {
+    margin-top: 10px;
+}
+
+.highlights h2 {
+    color: #35427c;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 13px;
+}
+
+.highlights p {
+    font-size: 15px;
+    margin-bottom: 11px;
+    line-height: 1.4;
+}
+
+.highlights i {
+    color: #36ae78;
+    margin-right: 9px;
+}
+
+/* BOOKING */
+.booking-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.booking-now {
+    background: #ed963d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 22px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-now i {
+    margin-left: 10px;
+}
+
+.booking-now:hover {
+    background: #d8751c;
+}
+
+.favorite {
+    width: 30px;
+    height: 30px;
+    border: 2px solid #399bd4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #399bd4;
+    text-decoration: none;
+}
+
+/* SIDE GALLERY */
+.side-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 65%;
+    margin: 18px auto 0;
+}
+
+.side-gallery img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+/* SCHEDULE */
+.schedule {
+    position: relative;
+    margin-top: 17px;
+}
+
+.schedule h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #35427c;
+    font-weight: normal;
+    margin-bottom: 17px;
+}
+
+.schedule h2 i {
+    color: #3021a6;
+    font-size: 25px;
+    margin-right: 8px;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 12px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 13px;
+    width: 3px;
+    background: #3021a6;
+}
+
+.timeline-item {
+    display: flex;
+    position: relative;
+    gap: 15px;
+    padding-bottom: 20px;
+}
+
+.timeline-icon {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    background: #3021a6;
+    color: white;
+    border: 3px solid #e6e5f8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    font-size: 9px;
+}
+
+.day-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.day-heading {
+    display: flex;
+    gap: 25px;
+    margin: 3px 0 12px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: #424b80;
+}
+
+.day-heading strong {
+    font-weight: normal;
+}
+
+.day-content ul {
+    padding-left: 17px;
+}
+
+.day-content li {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* PRICE DETAILS */
+.price-details {
+    display: flex;
+    gap: 18px;
+    background: #e4f2ff;
+    padding: 13px;
+    border-radius: 10px;
+    width: 52%;
+    margin: -110px 0 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.included,
+.excluded {
+    flex: 1;
+    min-width: 0;
+}
+
+.excluded {
+    border-left: 1px solid #c9dced;
+    padding-left: 12px;
+}
+
+.price-details h4 {
+    color: #40518c;
+    font-size: 12px;
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+
+.included h4 i {
+    color: #edc13b;
+}
+
+.excluded h4 i {
+    color: #d36ac0;
+}
+
+.price-details p {
+    font-size: 10px;
+    margin-bottom: 8px;
+    color: #53698d;
+}
+
+.price-details p i {
+    color: #43a4c9;
+    margin-right: 4px;
+}
+
+/* FOOTER */
+.footer {
+    background: #251b88;
+    color: white;
+    min-height: 220px;
+    padding: 45px 25px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.75fr 0.9fr 1.1fr 0.8fr 0.9fr;
+    gap: 15px;
+    align-items: start;
+}
+
+.footer-logo h2 {
+    font-size: 28px;
+    white-space: nowrap;
+}
+
+.footer-logo h2 i {
+    color: #f07b55;
+    font-size: 35px;
+    margin-right: 5px;
+}
+
+.footer-logo p {
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-item > i {
+    font-size: 37px;
+    width: 45px;
+    text-align: center;
+}
+
+.footer-item h4,
+.social h4,
+.newsletter h4 {
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.footer-item p {
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    font-size: 23px;
+    text-decoration: none;
+    color: #399bd4;
+}
+
+.social-icons a:nth-child(2) {
+    color: #f44336;
+}
+
+.social-icons a:nth-child(3) {
+    color: #e879a7;
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 9px;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+
+    .header {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .navbar {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .side-gallery {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .side-gallery img {
+        width: 50%;
+    }
+
+    .price-details {
+        margin: 15px 0;
+        width: 100%;
+    }
+
+    .footer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .header-icons {
+        display: none;
+    }
+
+    .banner {
+        height: 190px;
+        padding: 25px 15px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .banner-content p {
+        font-size: 15px;
+    }
+
+    .main-image {
+        height: 230px;
+    }
+
+    .small-images {
+        gap: 5px;
+    }
+
+    .small-images img {
+        height: 65px;
+    }
+
+    .tour-information {
+        padding: 20px 5px;
+    }
+
+    .tour-information > h2 {
+        font-size: 23px;
+    }
+
+    .day-heading {
+        gap: 15px;
+    }
+
+    .price-details {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .footer {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px 15px;
+    }
+}
